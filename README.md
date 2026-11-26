@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Med Slah Bouafif
 
-<!--
-**MedSlahB/MedSlahB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cloud & DevOps Engineer | DevSecOps | Infrastructure Automation
 
-Here are some ideas to get you started:
+Engineering graduate focused on cloud infrastructure, DevOps practices,
+CI/CD automation, container orchestration, and infrastructure security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Technologies
+
+- **Cloud & Infrastructure:** OpenStack, Azure, Linux
+- **Containers:** Docker, Kubernetes, OpenShift
+- **CI/CD & GitOps:** Jenkins, Tekton, Argo CD, Helm
+- **Security:** Keycloak, RBAC, SCC, Network Policies
+- **Observability:** Prometheus, Grafana, Loki, Alertmanager
+- **Automation:** Ansible, Git, Bash
+
+## Featured Projects
+
+### OpenShift Security & Automation
+My final-year engineering project: a local OpenShift lab exploring
+cluster security, identity integration, CI/CD, GitOps, and observability.
+
+[View project](https://github.com/MedSlahB/openshift-security-project)
+
+### OpenShift Demo Application
+A small Node.js application used to demonstrate deployment on OpenShift.
+
+[View repository](https://github.com/MedSlahB/openshift-demo-app)
+
+### Spring Boot CI/CD Demo
+A learning project exploring Jenkins, Docker, and Kubernetes deployment.
+
+[View repository](https://github.com/MedSlahB/test)
+
+### Vehicle Expense Tracker
+An Android application for managing vehicle-related expenses.
+
+[View repository](https://github.com/MedSlahB/rhouma)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-slah-bouafif-38641a247/)
