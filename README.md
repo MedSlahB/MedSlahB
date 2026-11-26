@@ -30,12 +30,12 @@ A small Node.js application used to demonstrate deployment on OpenShift.
 ### Spring Boot CI/CD Demo
 A learning project exploring Jenkins, Docker, and Kubernetes deployment.
 
-[View repository](https://github.com/MedSlahB/test)
+[View repository](https://github.com/MedSlahB/spring-boot)
 
 ### Vehicle Expense Tracker
 An Android application for managing vehicle-related expenses.
 
-[View repository](https://github.com/MedSlahB/rhouma)
+[View repository](https://github.com/MedSlahB/vehicle-expense-tracker)
 
 ## Connect
 
