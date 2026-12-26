@@ -22,10 +22,11 @@ cluster security, identity integration, CI/CD, GitOps, and observability.
 
 [View project](https://github.com/MedSlahB/openshift-security-project)
 
-### OpenShift Demo Application
-A small Node.js application used to demonstrate deployment on OpenShift.
+### GitOps Application Delivery
+The application and manifests used by the lab: Tekton builds the image and
+updates Git, and Argo CD deploys it.
 
-[View repository](https://github.com/MedSlahB/openshift-demo-app)
+[View repository](https://github.com/MedSlahB/app)
 
 ### Spring Boot CI/CD Demo
 A learning project exploring Jenkins, Docker, and Kubernetes deployment.
