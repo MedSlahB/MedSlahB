@@ -28,15 +28,6 @@ updates Git, and Argo CD deploys it.
 
 [View repository](https://github.com/MedSlahB/app)
 
-### Spring Boot CI/CD Demo
-A learning project exploring Jenkins, Docker, and Kubernetes deployment.
-
-[View repository](https://github.com/MedSlahB/spring-boot)
-
-### Vehicle Expense Tracker
-An Android application for managing vehicle-related expenses.
-
-[View repository](https://github.com/MedSlahB/vehicle-expense-tracker)
 
 ## Connect
 
